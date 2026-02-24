@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Projeto Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        
+        body {
+            background-color: black;
+        }
+
+        #navegacao {
+            margin-left: 500px;
+            padding: 10px;
+            margin-top: 30px;
+        }
+
+        #navegar {
+            color: rgb(0, 110, 255);
+            text-decoration: none;
+            margin-left: 40px;
+            font-size: 17px;
+        }
+
+        #navegarD {
+            color: rgba(221, 221, 221, 0.664);
+            text-decoration: none;
+            margin-left: 40px;
+            font-size: 17px;
+        }
+
+        #icone {
+            font-size: 40px;
+            margin-right: 15px;
+            margin-left: 30px;
+            color: white;
+            cursor: pointer;
+        }
+
+        #input1 {
+            margin-top: 5px;
+        }
+
+        #centro {
+            background-color: white;
+            padding-top: 15px;
+        }
+
+        #prop1 {
+            margin-bottom: 15px;
+        }
+
+        #icn {
+            font-size: 35px;
+            margin: 3px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        footer {
+            color: white;
+        }
+
+        #prop2 {
+            margin-top: -150px;
+        }
+ 
+        #input1 {
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 5px;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.795);
+            padding: 3px;
+            padding-left: 5px;
+            margin-right: 10px;
+        }
+
+        #botao {
+            background-color: black;
+            color: white;
+            border: 2px solid white;
+            border-radius: 10px;
+            cursor: pointer;
+
+            margin-top: 10px;
+            margin-left: 110px;
+
+            width: 180px;
+            height: 35px;
+        }
+
+        #botao:hover {
+            color: black;
+            background-color: black;
+            border: none;
+        }
+
+        #botao:focus {
+            border: 2px solid rgb(255, 0, 0);
+            border-radius: 5px;
+            color: rgb(255, 0, 0);
+            background-color: rgba(0, 0, 0, 0.795);
+            padding: 3px;
+            padding-left: 5px;
+        }
+
+        #fot {
+            cursor: pointer;
+        }
+
+        #informa {
+            cursor: pointer;
+        }
+
+    </style>
+    
+</head>
+<body>
+
+    <header>
+        <div class="container">
+
+            <div class="row">
+                <div class="col">
+                    <h1 style="margin-bottom: 30px;"><img src="img/Modern streetwear logo for a sneaker store called _Urban Kicks_, bold sans-serif typography, _Urban_ in white and _Kicks_ in neon green, black background, minimalist sneaker silhouette integrated into the text, cle.jpg" width="200px" alt=""></h1>
+                </div>
+
+                <div id="navegacao" class="col">
+                    <a id="navegar" href="#">Home</a>
+                    <a id="navegar" href="#">Link</a>
+                    <a id="navegar" href="#">Link</a>
+                    <a id="navegarD" href="#">Desativado</a>
+                </div>
+            </div>
+
+            <div class="row">
+
+                <div id="busca" class="col-lg-4 col-6">
+                    <nav class="navbar bg-body-tertiary">
+                        <div class="container-fluid">
+                            <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                            </form>
+                        </div>
+                    </nav>
+                </div>
+
+                <div class="col-lg-4 col-6">
+                    <i id="icone" class="fa-brands fa-facebook-f"></i>
+                    <i id="icone" class="fa-brands fa-instagram"></i>
+                    <i id="icone" class="fa-brands fa-youtube"></i>
+                    <i id="icone" class="fa-brands fa-linkedin-in"></i>
+                </div>
+
+                <div class="col-lg-4 col-12">
+
+                    <div class="escreve" style="display: flex;">
+                        <input id="input1" type="text" placeholder="Seu email">
+                        <br>
+                        <input id="input1" type="text" placeholder="Senha">
+                    </div>
+
+                    <button id="botao" type="submit">Enviar</button>
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main style="background-color: rgb(20, 20, 20);">
+        <div class="container">
+
+            <div class="row mt-4">
+                <div class="col-12">
+
+                    <div id="banner">
+                    
+                            <div class="imgbanner">
+                                <img src="img/homem esquiando na neve.jpg" class="d-block w-100">
+                            </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div id="centro" class="row mt-4">
+
+                <div class="col-lg-8 col-12">
+                    <div class="row">
+
+                        <div class="col-6 border">
+                            <div class="produto1">
+
+                                <img src="img/tenis marca UK em cima da caixa dele dentro de uma loja de tenis.jpg" class="card-img-top">
+
+                                <div class="informacaop1">
+                                    <p class="titulop1">God of War - Ragnarok</p>
+                                    <p class="descricaop1">Uma aventura cheia de ação intensa e batalhas mitológicas. Explore os reinos nórdicos com Kratos e Atreus em uma jornada emocionante e cinematográfica.</p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="col-6 border">
+                            <div class="produto2">
+
+                                <img src="img/tenis preto marca UK em cima da caixa dele dentro de uma loja de tenis.jpg" class="card-img-top">
+
+                                <div class="informacaop2">
+                                    <p class="titulop2">Mortal Kombat</p>
+                                    <p class="descricaop2">Mortal Kombat 1 traz combates intensos, gráficos impressionantes e finalizações icônicas. Escolha seu lutador e enfrente batalhas épicas cheias de ação.</p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+                <div class="col-lg-4 col-12">
+
+                    <div class="propaganda" style="margin-left: -13px;">
+                        <img id="prop1" src="img/0kDMyYWYmpjci5SbvNmLvRmb112bsVGczF2YyFWbAFGbldmbhNXasVmOwkDN0MjNwkjNzozZlBnauQTO0cjM3YzM3IjRyUyM3IjRyUSMGJTJ1QDM0EzXtUTMt8VbvNmLyBXbtkmLwBXYGJTJGJTJBNTJwRHdopTO.jpeg" width="430px" height="170px" alt="">
+                        <img id="prop2" src="img/ChatGPT Image 24 de fev. de 2026, 15_11_57.png" width="430px" height="400px" alt="">
+                    </div>
+                    
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+
+    <footer class="mt-4">
+        <div class="container">
+
+            <div class="footer" style="display: flex;">
+
+                <div id="informa" class="col">
+                    <p>email: <br> exemple@gmail.com</p>
+                    <p>Endereço: <br> Rua José Benedito Batalha - 127</p>
+                    <p>Telefone: <br> +55 (11) 93563-5225</p>
+                </div>
+
+                <div class="col">
+
+                    <div class="icons">
+                        <i id="icn" class="fa-brands fa-facebook-f"></i>
+                        <i id="icn" class="fa-brands fa-instagram"></i>
+                        <i id="icn" class="fa-brands fa-youtube"></i>
+                        <i id="icn" class="fa-brands fa-linkedin-in"></i>
+                    </div>
+
+                    <p id="fot">
+                        Jogos
+                        <br>
+                        HardWare
+                        <br>
+                        Celulares
+                        <br>
+                        Pc Gamer
+                        <br>
+                        Contato
+                        <br>
+                        Login
+                    </p>
+                   
+
+                </div>
+
+                <div class="col">
+                    <center>
+                        <p><img src="img/Modern streetwear logo for a sneaker store called _Urban Kicks_, bold sans-serif typography, _Urban_ in white and _Kicks_ in neon green, black background, minimalist sneaker silhouette integrated into the text, cle.jpg" width="200px" alt=""></p>
+                    </center>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
